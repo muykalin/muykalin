@@ -1,5 +1,5 @@
 # Hi there, I'm Muy Kalin
- I am a third-year Computer Science student at Cambodian <br>Mekong University with a strong focus on web Development.<br> <br>I have practical experience developing responsive and <br>interactive web applications using HTML, CSS, JavaScript, <br>Bootstrap, React, PHP-Laravel and Library components <br>through real-world practice, personal projects and <br>self-learning.
+ I am a four-year Computer Science student at Cambodian <br>Mekong University with a strong focus on web Development.<br> <br>I have practical experience developing responsive and <br>interactive web applications using HTML, CSS, JavaScript, <br>Bootstrap, React, PHP-Laravel and Library components <br>through real-world practice, personal projects and <br>self-learning.
 
 
 ## 🌐 Socials:
